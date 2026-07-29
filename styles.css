@@ -445,12 +445,6 @@ p {
   font-size: 14px;
 }
 
-.technical-text {
-  font-family: Consolas, "Courier New", monospace;
-  font-size: 0.94em;
-  overflow-wrap: anywhere;
-}
-
 .legal-page {
   max-width: 900px;
   padding-block: 64px 88px;
@@ -687,8 +681,10 @@ p {
 
   .site-nav a {
     min-width: 0;
-    padding-inline: 5px;
+    min-height: 44px;
+    padding: 7px 8px;
     font-size: 13px;
+    line-height: 1.2;
   }
 
   .home-hero-inner {
@@ -757,63 +753,269 @@ p {
   }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 600px) {
   .shell {
     width: min(100% - 24px, 1080px);
   }
 
+  .header-inner {
+    padding-block: 10px;
+    gap: 8px;
+  }
+
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
   .site-nav a {
-    font-size: 12px;
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 7px 9px;
+    font-size: 13px;
   }
 
   .home-hero-inner {
-    min-height: 430px;
-    padding-block: 50px;
+    min-height: 0;
+    padding-block: 30px 34px;
   }
 
-  .home-hero h1,
+  .home-hero h1 {
+    font-size: 2.6rem;
+  }
+
   h1 {
     font-size: 2.4rem;
   }
 
-  .hero-actions {
-    align-items: stretch;
-    flex-direction: column;
+  h2 {
+    font-size: 1.55rem;
   }
 
+  h3 {
+    font-size: 1.12rem;
+  }
+
+  .lead {
+    margin-top: 14px;
+  }
+
+  .hero-actions {
+    align-items: center;
+    flex-direction: row;
+    gap: 8px 10px;
+    margin-top: 20px;
+  }
+
+  .button-link,
   .hero-actions .button-link,
-  .action-group,
   .action-group .button-link {
-    width: 100%;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 9px 14px;
+  }
+
+  .availability-note {
+    margin-top: 16px;
+  }
+
+  .page-band {
+    padding-block: 44px;
+  }
+
+  .feature-grid {
+    margin-top: 26px;
+    gap: 12px;
   }
 
   .feature-item {
-    padding: 21px;
+    padding: 18px;
+  }
+
+  .feature-item p {
+    margin-top: 10px;
+  }
+
+  .split-section {
+    gap: 22px;
+  }
+
+  .assurance-list {
+    gap: 6px;
+  }
+
+  .action-group {
+    max-width: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+  }
+
+  .text-link {
+    display: inline-flex;
+    width: fit-content;
+    min-height: 44px;
+    align-items: center;
+    padding: 8px 2px;
+    text-align: left;
+  }
+
+  .legal-page {
+    width: min(100% - 20px, 900px);
+    padding-block: 36px 48px;
+  }
+
+  .legal-hero {
+    margin-bottom: 22px;
+  }
+
+  .legal-hero .lead {
+    line-height: 1.55;
   }
 
   .section-nav {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
   }
 
   .section-nav a {
     min-width: 0;
+    min-height: 44px;
+    padding: 7px 10px;
+  }
+
+  .legal-document {
+    line-height: 1.6;
   }
 
   .legal-document section {
-    padding: 24px 19px;
+    padding: 22px 18px;
+  }
+
+  .legal-document h2 {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+  }
+
+  .legal-document p + p {
+    margin-top: 11px;
+  }
+
+  .legal-document ul,
+  .legal-document ol {
+    margin-top: 12px;
+    padding-left: 20px;
+  }
+
+  .legal-document li + li {
+    margin-top: 7px;
   }
 
   .warning-section {
-    padding-left: 16px !important;
+    padding-left: 15px !important;
+  }
+
+  .steps {
+    gap: 8px;
+  }
+
+  .steps li {
+    min-height: 40px;
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .steps li::before {
+    width: 32px;
+    height: 32px;
+  }
+
+  .footer-inner {
+    gap: 8px;
+    padding-block: 12px;
   }
 
   .footer-links {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
+  .footer-links a {
+    width: fit-content;
+    min-height: 44px;
+    flex: 0 0 auto;
+    padding: 8px;
+    font-size: 13px;
   }
 
   .footer-links a:last-child {
     grid-column: auto;
+  }
+}
+
+@media (max-width: 360px) {
+  .shell {
+    width: min(100% - 20px, 1080px);
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .brand-mark {
+    width: 42px;
+    height: 27px;
+  }
+
+  .site-nav {
+    gap: 4px;
+  }
+
+  .site-nav a {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+
+  .home-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  .feature-item {
+    padding: 17px;
+  }
+
+  .legal-page {
+    width: min(100% - 16px, 900px);
+  }
+
+  .legal-document section {
+    padding: 20px 15px;
+  }
+
+  .warning-section {
+    padding-left: 12px !important;
+  }
+
+  .section-nav a {
+    padding-inline: 9px;
+    font-size: 13px;
+  }
+
+  .footer-links {
+    gap: 5px;
   }
 }
 
