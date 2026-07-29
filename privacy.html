@@ -3,8 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for the SetSync workout tracking app.">
+  <meta name="description" content="SetSync Privacy Policy covering account data, workouts, personal records, body weight, measurements, local settings, Firebase, and deletion.">
+  <meta name="theme-color" content="#10213d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SetSync">
+  <meta property="og:title" content="Privacy Policy | SetSync">
+  <meta property="og:description" content="How SetSync handles account, workout, progress, preference, support, and deletion information.">
+  <meta property="og:url" content="https://setsync.fit/privacy.html">
+  <meta property="og:locale" content="en_US">
   <title>Privacy Policy | SetSync</title>
+  <link rel="canonical" href="https://setsync.fit/privacy.html">
   <link rel="icon" type="image/png" href="assets/setsync-icon.png">
   <link rel="apple-touch-icon" href="assets/setsync-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -14,116 +22,184 @@
 
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="privacy.html" aria-label="SetSync privacy policy">
-        <img class="brand-mark" src="assets/setsync-logo.png" alt="" aria-hidden="true">
+      <a class="brand" href="index.html" aria-label="SetSync home">
+        <img class="brand-mark" src="assets/setsync-logo.png" alt="">
         <span>SetSync</span>
       </a>
-      <nav class="site-nav" aria-label="Legal pages">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
         <a class="active" href="privacy.html" aria-current="page">Privacy</a>
         <a href="delete-account.html">Delete account</a>
       </nav>
     </div>
   </header>
 
-  <main id="main-content" class="shell page-content">
-    <section class="hero">
+  <main id="main-content" class="shell legal-page">
+    <header class="legal-hero">
       <p class="eyebrow">Your data, clearly explained</p>
       <h1>Privacy Policy</h1>
-      <p class="lead">This policy explains what information SetSync uses, why it is needed, and the choices available to you.</p>
-      <p class="effective-date">Effective date: July 6, 2026</p>
-    </section>
+      <p class="lead">This policy explains what information SetSync handles, why it is needed, and the controls available to you.</p>
+      <p class="effective-date">Effective date: July 29, 2026</p>
+    </header>
 
-    <article class="content-card policy-content">
-      <section>
+    <nav class="section-nav" aria-label="Privacy policy highlights">
+      <a href="#information-you-provide">Information</a>
+      <a href="#local-storage">Device storage</a>
+      <a href="#retention">Retention</a>
+      <a href="#account-deletion">Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <article class="legal-document">
+      <section id="about">
         <h2>1. About SetSync</h2>
-        <p>SetSync is a workout tracking application provided by its independent developer. In this policy, “SetSync,” “we,” and “us” refer to the app and its developer.</p>
-        <p>Questions about this policy can be sent to <span class="email-address">setsyncworkout@gmail.com</span>. You can also <a href="mailto:setsyncworkout@gmail.com">open your email app</a>.</p>
+        <p>SetSync is a fitness application provided by its independent developer. In this policy, "SetSync," "we," and "us" refer to the app and its developer.</p>
+        <p>SetSync is free to use. It has no paid subscriptions or in-app purchases. This policy covers the SetSync app, this website, and support or privacy requests sent to the developer.</p>
       </section>
 
-      <section>
-        <h2>2. Information SetSync collects</h2>
-        <p>Depending on how you use the app, SetSync may store:</p>
-        <ul>
-          <li>Your email address and Firebase user ID.</li>
-          <li>Workout history and workout details, including exercises, sets, repetitions, weights, plate counts, drop sets, and supersets.</li>
-          <li>Workout templates and suggested template values.</li>
-          <li>Personal record markers associated with workout sets.</li>
-          <li>Weight, progress, and body measurement entries that you choose to add.</li>
-          <li>App preferences, including units, week start, rest timer, auto-pause, PR feedback, and template update settings.</li>
+      <section id="information-you-provide">
+        <h2>2. Information you provide</h2>
+        <p>The information SetSync handles depends on the features you choose to use.</p>
+        <ul class="detail-list">
+          <li><strong>Account information:</strong> your email address and the password you submit to Firebase Authentication for account creation, sign-in, email verification, password reset, and reauthentication. Firebase assigns a user ID and maintains verification, authentication-state, and related security metadata. The developer does not store a separate copy of your password.</li>
+          <li><strong>Workouts and history:</strong> workout names, dates, timestamps, status, start and completion times, duration, notes, exercise names, set order and position, repetitions, weight or plate values, load mode, parent-set and drop-position relationships, supersets, completed-workout summaries, template source, and related workout details.</li>
+          <li><strong>Workout templates:</strong> template names and notes, exercises, normal and drop sets, repetitions, weights, plate counts, supersets, reused or suggested values, and template update preferences.</li>
+          <li><strong>Body weight:</strong> body-weight entries, dates and timestamps, weight-unit preference, and a target-weight goal.</li>
+          <li><strong>Body measurements:</strong> a selected or custom body-area or measurement type, measurement value, measurement date, and creation or update timestamps. Body-weight and body-measurement information may be health or fitness information.</li>
+          <li><strong>Preferences:</strong> kilograms or pounds, week-start day, rest-timer and auto-pause choices, personal-record sound or haptic feedback, template update settings, language selection (System, English, or Romanian), appearance selection (System, Light, or Dark).</li>
+          <li><strong>Support communications:</strong> if you email <a href="mailto:setsyncworkout@gmail.com">setsyncworkout@gmail.com</a>, the developer receives your email address, message, and anything you voluntarily attach or include.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>3. How information is used</h2>
-        <p>SetSync uses this information to provide and maintain core app features, including:</p>
+      <section id="generated-information">
+        <h2>3. Information generated from your use of SetSync</h2>
+        <p>SetSync calculates information from the entries you provide so it can show useful workout and progress views. This may include:</p>
         <ul>
-          <li>Creating and accessing your account.</li>
-          <li>Recording workouts and showing workout history.</li>
-          <li>Tracking progress, measurements, and personal records.</li>
-          <li>Creating, using, and updating workout templates.</li>
-          <li>Remembering your app and workout preferences.</li>
-          <li>Keeping your data associated with your authenticated account.</li>
+          <li>Workout volume, duration, workout counts, weekly counts, and completed-workout summaries.</li>
+          <li>Progress differences, trends, graph values, latest-entry summaries, and change calculations for body weight and measurements.</li>
+          <li>Calendar indicators, activity dates, measurement counts, and other history summaries.</li>
+          <li>Suggested or reused template values based on workout and template data.</li>
+          <li>Personal-record eligibility, compatibility metadata, and markers derived automatically from workout history, including weight, repetition, plate, exercise-wide, set-position, and drop-position records.</li>
         </ul>
+        <p>SetSync may perform a silent, versioned background repair that replays existing completed workout history to reconstruct accurate personal-record metadata. This repair processes workout information already associated with your account and updates derived PR markers; it does not collect a new category of personal information. PR labels may also be compacted for display without changing the underlying workout entries.</p>
       </section>
 
-      <section>
-        <h2>4. Firebase and Google services</h2>
-        <p>SetSync uses Firebase Authentication for account access and Cloud Firestore for storing app data. These services are provided by Google and may process information as needed to operate, secure, and maintain their services.</p>
-        <p>Google’s handling of data is also governed by its own terms and privacy policies.</p>
+      <section id="local-storage">
+        <h2>4. Information stored on your device</h2>
+        <p>SetSync stores limited information locally where needed to operate the app. This can include your language and appearance choices, account-scoped preference caches linked to your Firebase user ID, and Firebase authentication or session information used to keep you signed in. The app may also hold temporary application state while it is running.</p>
+        <p>Local preference and authentication storage is not data sharing. It is protected by the safeguards available on your device, but no local storage method can be guaranteed to be perfectly secure. Clearing app data or uninstalling SetSync may remove local information, but it does not delete your SetSync account or cloud-hosted account data.</p>
       </section>
 
-      <section>
-        <h2>5. Data sharing and advertising</h2>
-        <p>SetSync does not sell your personal data and does not use your data for advertising.</p>
-        <p>Information may be processed by Firebase and Google as service providers so that authentication, storage, and other app functionality can work. Information may also be disclosed if required by applicable law or a valid legal process.</p>
+      <section id="uses">
+        <h2>5. How SetSync uses information</h2>
+        <p>SetSync uses information only to provide, secure, maintain, and support the service. Uses include:</p>
+        <ul>
+          <li>Creating and authenticating accounts, verifying email addresses, resetting passwords, and keeping users signed in.</li>
+          <li>Saving and retrieving data associated with the authenticated Firebase user ID.</li>
+          <li>Recording and displaying workouts, completed history, notes, duration, and workout summaries.</li>
+          <li>Creating, reusing, editing, and updating workout templates.</li>
+          <li>Calculating personal records and repairing derived historical PR metadata.</li>
+          <li>Displaying body-weight goals, body-weight and measurement history, progress, charts, and calendar activity.</li>
+          <li>Remembering language, appearance, units, week-start, timer, feedback, and template preferences.</li>
+          <li>Operating account and data deletion.</li>
+          <li>Responding to support, account ownership, privacy, and deletion requests.</li>
+          <li>Securing, maintaining, troubleshooting, and debugging SetSync and its supporting services.</li>
+        </ul>
+        <p>SetSync does not use app information for advertising, unrelated marketing, or user profiling.</p>
       </section>
 
-      <section>
-        <h2>6. Device features and permissions</h2>
-        <p>SetSync may use device audio and haptics for optional in-app feedback, such as personal record feedback. SetSync does not record audio.</p>
-        <p>SetSync does not use your camera, contacts, or location.</p>
+      <section id="firebase">
+        <h2>6. Firebase and Google service providers</h2>
+        <p>SetSync uses Firebase Authentication for email and password accounts, verification, password reset, persistent authentication, and reauthentication. It uses Cloud Firestore and Firebase/Google infrastructure to store and synchronize user-scoped app data.</p>
+        <p>Google generally acts as a service provider when processing SetSync data through these Firebase services. Google may process authentication credentials, email addresses, Firebase user IDs, IP addresses, user-agent information, and other technical, security, or service information required to provide, protect, and maintain those services.</p>
+        <p>Google's processing is also governed by its own terms, retention requirements, and privacy practices. Learn more from the official <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" aria-label="Firebase privacy and security information (opens in a new tab)">Firebase privacy and security information</a>.</p>
       </section>
 
-      <section>
-        <h2>7. Account deletion</h2>
-        <p>You can delete your account in the app by opening <strong>Account</strong> and selecting <strong>Delete account</strong>. If you cannot access the app, email <span class="email-address">setsyncworkout@gmail.com</span> and include the email address connected to your SetSync account.</p>
-        <p>See the <a href="delete-account.html">account deletion instructions</a> for more information.</p>
+      <section id="external-support">
+        <h2>7. External links and optional Ko-fi support</h2>
+        <p>SetSync links to <a href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer" aria-label="The external SetSync page on Ko-fi (opens in a new tab)">the external SetSync page on Ko-fi</a> for optional financial support. Donations are not required to use SetSync, do not unlock features, and are not a SetSync subscription or in-app purchase.</p>
+        <p>SetSync does not store payment-card or bank-account information. Ko-fi and its payment processors, including Stripe and PayPal, process donation and payment information under their own terms and privacy policies. When you open the link, your browser connects directly to Ko-fi and Ko-fi may receive ordinary web-request information.</p>
+        <p>SetSync account data and workout data are not intentionally sent to Ko-fi merely because you open the support link. Deleting a SetSync account does not delete a separate Ko-fi account or Ko-fi PayPal and Stripe transaction record.</p>
       </section>
 
-      <section>
-        <h2>8. Data retention and deletion</h2>
-        <p>Account and workout data is generally retained while your SetSync account remains active. When account deletion is completed, SetSync is designed to remove the Firebase Authentication account and associated user data stored for the app.</p>
-        <p>Some information may remain temporarily in service-provider backups, security logs, or records where retention is reasonably necessary for legal, security, or operational purposes.</p>
+      <section id="sharing">
+        <h2>8. Data sharing, sale, advertising and website analytics</h2>
+        <p>SetSync does not sell personal data, does not share app data with advertisers, and does not display advertisements.</p>
+        <p>Firebase and Google process information as service providers so authentication, storage, synchronization, security, and related app functions can operate. Information may also be disclosed where reasonably necessary to comply with applicable law, a valid legal process, or to protect the security and rights of users, the service, or others.</p>
+        <p>This static website does not set cookies and does not include analytics scripts, tracking pixels, advertising scripts, or third-party fonts. If you choose an external link, such as Ko-fi or Firebase information, the destination website processes the resulting visit under its own practices.</p>
       </section>
 
-      <section>
-        <h2>9. Security</h2>
-        <p>SetSync uses Firebase services and account-based access controls to help protect user data. We take reasonable steps to limit access to your information, but no storage or transmission method can be guaranteed to be completely secure.</p>
+      <section id="device-features">
+        <h2>9. Device features and permissions</h2>
+        <p>Internet access is required to create or authenticate an account and synchronize cloud data. SetSync may play optional audio feedback and use vibration or haptics for selected feedback, including personal-record feedback.</p>
+        <p>SetSync does not record audio or use the microphone. It does not use the camera, access contacts, or access precise or approximate location.</p>
       </section>
 
-      <section>
-        <h2>10. General audience</h2>
-        <p>SetSync is designed for a general audience. It is not specifically directed at children. If you are under the age required to create an online account in your region, you should use SetSync with permission from a parent or guardian.</p>
+      <section id="security">
+        <h2>10. Data security</h2>
+        <p>SetSync uses Firebase Authentication, email-verification checks, Firebase user-ID-scoped data paths, and Firestore Security Rules to help restrict access to authenticated users and their own data. Firebase services provide encrypted network transport using HTTPS.</p>
+        <p>SetSync and its service providers use reasonable technical and organisational safeguards, but no account system, transmission, or storage method is completely secure. SetSync does not claim end-to-end encryption or guarantee absolute security.</p>
       </section>
 
-      <section>
-        <h2>11. Changes to this policy</h2>
-        <p>This policy may be updated when SetSync features, services, or legal requirements change. The effective date at the top of this page will be updated when changes are published.</p>
+      <section id="retention">
+        <h2>11. Data retention</h2>
+        <p>Account-associated information is generally retained while your SetSync account remains active. You can edit or delete individual workouts, templates, body-weight entries, and body measurements where those controls are available in the app.</p>
+        <p>When account deletion is completed, the implemented deletion process removes the Firebase Authentication account and user-scoped SetSync data. Some information may persist temporarily in Firebase or Google backups, security or operational logs, or records that a service provider must retain for legal or security reasons. SetSync does not promise a specific backup-removal period.</p>
+        <p>Support emails may be retained for as long as reasonably needed to respond, troubleshoot, maintain security, verify account ownership, or document completed privacy and deletion requests.</p>
       </section>
 
-      <section>
-        <h2>12. Contact</h2>
-        <p>For privacy questions, account deletion requests, or other data concerns, email <span class="email-address">setsyncworkout@gmail.com</span>. If the email link does not open your email app, copy and paste the address manually.</p>
+      <section id="account-deletion">
+        <h2>12. Account and data deletion</h2>
+        <p>In the app, open <strong>Account</strong>, select <strong>Delete account</strong>, confirm the warning, enter your current password when reauthentication is required, and complete deletion.</p>
+        <p>If you cannot access the app, email <a href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">setsyncworkout@gmail.com</a> from, or identify, the email address connected to the account. Do not send your password. The developer may request additional non-password information to verify ownership and will process a verified request as soon as reasonably practical.</p>
+        <p>Deletion covers the user-scoped SetSync information connected to the Firebase user ID, including where applicable:</p>
+        <ul>
+          <li>The Firebase Authentication account and user profile or settings documents.</li>
+          <li>Preferences, workout sessions and history, and workout templates.</li>
+          <li>Body-weight entries, the target-weight goal, and body measurements.</li>
+          <li>Calendar or activity markers and derived personal-record metadata.</li>
+          <li>Other user-scoped SetSync data stored for the account.</li>
+        </ul>
+        <p>Uninstalling SetSync does not delete the account or cloud data. Deleting a SetSync account also does not delete a Google account, Ko-fi account, Stripe or PayPal record, email-provider record, or any other separate third-party account. See the complete <a href="delete-account.html">SetSync account-deletion instructions</a>.</p>
+      </section>
+
+      <section id="choices">
+        <h2>13. Your choices and rights</h2>
+        <p>You can view much of your information in SetSync, edit or delete supported entries, change app preferences, and delete your account. You may also contact support for an access, correction, deletion, restriction, or copy request.</p>
+        <p>Depending on your location, applicable law may provide some or all of these rights. Identity verification may be required before a request is completed. This section is general information and is not legal advice.</p>
+      </section>
+
+      <section id="international-processing">
+        <h2>14. International processing</h2>
+        <p>Firebase, Google, and email or support providers may process information in countries other than the country where you live. Their processing locations and safeguards are governed by their service configurations, terms, and applicable law. SetSync does not claim a specific Firebase storage region in this policy.</p>
+      </section>
+
+      <section id="age-requirements">
+        <h2>15. Age requirements</h2>
+        <p>SetSync is intended for users of all ages but is not directed to children under 16. Users who are below the age at which they may independently consent to online services in their region should use SetSync only with appropriate parent or guardian involvement.</p>
+      </section>
+
+      <section id="changes">
+        <h2>16. Changes to this policy</h2>
+        <p>This policy may be updated when SetSync features, services, or legal requirements change. Material updates will be reflected in the policy text, and the effective date at the top of this page will be changed when an update is published.</p>
+      </section>
+
+      <section id="contact">
+        <h2>17. Contact</h2>
+        <p>For privacy questions, support, account ownership issues, or account and data deletion requests, email <a href="mailto:setsyncworkout@gmail.com">setsyncworkout@gmail.com</a>. Include enough information to identify the SetSync account, but never send your password.</p>
       </section>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <span>SetSync</span>
-      <nav class="footer-links" aria-label="Footer links">
-        <a href="delete-account.html">Account deletion</a>
-        <a class="footer-support-link" href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer">Support SetSync</a>
+      <span class="footer-brand">SetSync</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:setsyncworkout@gmail.com">Contact</a>
+        <a href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer" aria-label="Support SetSync on Ko-fi (opens in a new tab)">Support SetSync</a>
       </nav>
     </div>
   </footer>

@@ -3,8 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Instructions for deleting a SetSync account and associated workout data.">
+  <meta name="description" content="Delete a SetSync account in the app or request deletion by email, with details about affected data and temporary retention.">
+  <meta name="theme-color" content="#10213d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SetSync">
+  <meta property="og:title" content="Delete Your Account | SetSync">
+  <meta property="og:description" content="How to permanently delete a SetSync account and its associated user-scoped app data.">
+  <meta property="og:url" content="https://setsync.fit/delete-account.html">
+  <meta property="og:locale" content="en_US">
   <title>Delete Your Account | SetSync</title>
+  <link rel="canonical" href="https://setsync.fit/delete-account.html">
   <link rel="icon" type="image/png" href="assets/setsync-icon.png">
   <link rel="apple-touch-icon" href="assets/setsync-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -14,59 +22,113 @@
 
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="privacy.html" aria-label="SetSync privacy policy">
-        <img class="brand-mark" src="assets/setsync-logo.png" alt="" aria-hidden="true">
+      <a class="brand" href="index.html" aria-label="SetSync home">
+        <img class="brand-mark" src="assets/setsync-logo.png" alt="">
         <span>SetSync</span>
       </a>
-      <nav class="site-nav" aria-label="Legal pages">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
         <a href="privacy.html">Privacy</a>
         <a class="active" href="delete-account.html" aria-current="page">Delete account</a>
       </nav>
     </div>
   </header>
 
-  <main id="main-content" class="shell page-content compact-page">
-    <section class="hero">
-      <p class="eyebrow">Account controls</p>
+  <main id="main-content" class="shell legal-page">
+    <header class="legal-hero">
+      <p class="eyebrow">Permanent account control</p>
       <h1>Delete your SetSync account</h1>
-      <p class="lead">You can delete your account directly in SetSync or contact support if you cannot access the app.</p>
-    </section>
+      <p class="lead">Delete your account directly in SetSync, or email support if you cannot access the app. You do not need to reinstall SetSync to submit a request.</p>
+      <div class="hero-actions">
+        <a class="button-link primary-link" href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">Request deletion by email</a>
+        <a class="button-link secondary-link" href="#in-app-deletion">View in-app steps</a>
+      </div>
+    </header>
 
-    <article class="content-card deletion-content">
-      <section>
-        <h2>Delete your account in the app</h2>
+    <nav class="section-nav" aria-label="Account deletion sections">
+      <a href="#in-app-deletion">In-app steps</a>
+      <a href="#email-request">Email request</a>
+      <a href="#data-affected">Data affected</a>
+      <a href="#temporary-retention">Retention</a>
+    </nav>
+
+    <article class="legal-document">
+      <section id="before-deleting" class="warning-section">
+        <h2>Before deleting</h2>
+        <ul>
+          <li>Account deletion is permanent.</li>
+          <li>Uninstalling SetSync alone does not delete your account or cloud data.</li>
+          <li>Preserve any information you want to keep before completing deletion.</li>
+          <li>SetSync has no paid subscription that needs to be cancelled.</li>
+        </ul>
+      </section>
+
+      <section id="in-app-deletion">
+        <h2>1. Delete your account in the app</h2>
         <ol class="steps">
-          <li><span class="step-number">1</span><span>Open SetSync.</span></li>
-          <li><span class="step-number">2</span><span>Go to <strong>Account</strong>.</span></li>
-          <li><span class="step-number">3</span><span>Tap <strong>Delete account</strong>.</span></li>
-          <li><span class="step-number">4</span><span>Follow the prompts to confirm deletion.</span></li>
+          <li><span>Open SetSync.</span></li>
+          <li><span>Open <strong>Account</strong>.</span></li>
+          <li><span>Select <strong>Delete account</strong>.</span></li>
+          <li><span>Confirm the deletion warning.</span></li>
+          <li><span>Enter your current password when reauthentication is required.</span></li>
+          <li><span>Complete deletion.</span></li>
         </ol>
+        <p class="small-note">Enter your password only in the SetSync reauthentication screen. Never send it by email.</p>
       </section>
 
-      <section class="callout">
-        <h2>Cannot access the app?</h2>
-        <p>If you cannot access the app, email <span class="email-address">setsyncworkout@gmail.com</span> and include the email address connected to your SetSync account.</p>
-        <p>For account security, we may ask you to verify that you own the account before processing the request.</p>
-        <p class="email-note">If the email button does not open your email app, copy and paste the address manually.</p>
-        <a class="primary-link" href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">Email SetSync support</a>
+      <section id="email-request" class="callout-section">
+        <h2>2. Request deletion by email</h2>
+        <p>If you cannot access the app, email <a href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">setsyncworkout@gmail.com</a>. Send the request from, or include, the email address connected to your SetSync account.</p>
+        <p>Do not send your password. To protect the account, the developer may reply and request additional non-password information to verify ownership. A verified request will be processed as soon as reasonably practical.</p>
+        <a class="button-link primary-link" href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">Email SetSync support</a>
       </section>
 
-      <section>
-        <h2>What deletion does</h2>
-        <p>Account deletion is designed to remove your Firebase Authentication account and associated SetSync workout data where possible. This includes the app data connected to your SetSync user ID.</p>
-        <p>Some information may remain temporarily in service-provider backups, security logs, or records where retention is reasonably necessary for legal, security, or operational purposes.</p>
+      <section id="data-affected">
+        <h2>3. Data affected by deletion</h2>
+        <p>The SetSync deletion process removes the Firebase Authentication account and user-scoped SetSync data connected to its Firebase user ID, including where applicable:</p>
+        <ul class="data-grid">
+          <li>Authentication account</li>
+          <li>User profile and settings documents</li>
+          <li>App preferences</li>
+          <li>Workout sessions and history</li>
+          <li>Workout templates</li>
+          <li>Derived personal-record metadata</li>
+          <li>Body-weight entries and target-weight goal</li>
+          <li>Body measurements and their history</li>
+          <li>Calendar and activity markers</li>
+          <li>Other user-scoped SetSync data</li>
+        </ul>
       </section>
 
-      <p class="back-link"><a href="privacy.html">Read the SetSync Privacy Policy</a></p>
+      <section id="temporary-retention">
+        <h2>4. Information that may remain temporarily</h2>
+        <p>Some information may persist temporarily in Firebase or Google service-provider backups, security logs, or operational logs. Minimal support or deletion records may also be retained where reasonably needed to document and secure a completed request or meet legal obligations.</p>
+        <p>SetSync does not promise a specific backup-removal deadline because service-provider retention and independent legal requirements may apply.</p>
+      </section>
+
+      <section id="third-party-services">
+        <h2>5. Separate third-party services</h2>
+        <p>Deleting a SetSync account does not delete a Google account, email-provider account, Ko-fi account, Stripe record, or any other separate third-party account or transaction record.</p>
+        <p>Optional Ko-fi support is external to SetSync and is not a SetSync subscription or in-app purchase.</p>
+      </section>
+
+      <section id="deletion-help">
+        <h2>6. Need help?</h2>
+        <p>For questions about deletion or the information connected to your account, email <a href="mailto:setsyncworkout@gmail.com">setsyncworkout@gmail.com</a>. Include enough information to identify the account, but never include your password.</p>
+        <p><a href="privacy.html">Read the SetSync Privacy Policy</a> for more information about data handling, retention, service providers, and privacy choices.</p>
+      </section>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <span>SetSync</span>
-      <nav class="footer-links" aria-label="Footer links">
+      <span class="footer-brand">SetSync</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a class="footer-support-link" href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer">Support SetSync</a>
+        <a href="delete-account.html" aria-current="page">Delete Account</a>
+        <a href="mailto:setsyncworkout@gmail.com">Contact</a>
+        <a href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer" aria-label="Support SetSync on Ko-fi (opens in a new tab)">Support SetSync</a>
       </nav>
     </div>
   </footer>
