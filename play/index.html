@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Continue to Google Play to download SetSync for Android.">
+  <meta name="theme-color" content="#09172d">
+  <title>Get SetSync on Google Play</title>
+  <link rel="canonical" href="https://setsync.fit/play/">
+  <link rel="icon" type="image/png" href="../assets/setsync-icon.png">
+  <link rel="apple-touch-icon" href="../assets/setsync-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .play-page {
+      min-height: 100vh;
+      color: #ffffff;
+      background: var(--navy-deep);
+    }
+
+    .play-main {
+      display: grid;
+      width: min(100% - 40px, 480px);
+      min-height: 100vh;
+      min-height: 100svh;
+      margin-inline: auto;
+      padding-block: clamp(24px, 5svh, 48px);
+      grid-template-rows: auto 1fr;
+      gap: 24px;
+    }
+
+    .play-brand {
+      display: inline-flex;
+      justify-self: center;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .play-brand-mark {
+      width: 60px;
+      height: auto;
+      filter: drop-shadow(0 7px 12px rgba(58, 122, 254, 0.25));
+    }
+
+    .play-content {
+      display: flex;
+      align-self: center;
+      align-items: center;
+      padding-bottom: clamp(36px, 9svh, 82px);
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .play-content h1 {
+      margin: 0;
+      color: #ffffff;
+      font-size: clamp(2.15rem, 9vw, 2.65rem);
+    }
+
+    .play-intro {
+      max-width: 32ch;
+      margin: 14px 0 0;
+      color: #c9d5e6;
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+
+    .play-actions {
+      display: flex;
+      align-items: center;
+      margin-top: 22px;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .play-store-link {
+      display: inline-flex;
+      border-radius: 10px;
+      line-height: 0;
+      transition: transform 160ms ease, opacity 160ms ease;
+    }
+
+    .play-store-link:hover {
+      transform: translateY(-2px);
+    }
+
+    .play-store-link:focus-visible {
+      outline: 3px solid rgba(121, 166, 255, 0.75);
+      outline-offset: 4px;
+      border-radius: 10px;
+    }
+
+    .play-store-link:active {
+      opacity: 0.88;
+      transform: translateY(0);
+    }
+
+    .play-store-badge {
+      display: block;
+      width: min(205px, 72vw);
+      height: auto;
+    }
+
+    .play-browser-link {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      padding: 8px 4px;
+      color: #c9d5e6;
+      font-size: 14px;
+      line-height: 1.35;
+      text-decoration-color: rgba(201, 213, 230, 0.55);
+      transition: color 160ms ease, text-decoration-color 160ms ease;
+    }
+
+    .play-browser-link:hover {
+      color: #ffffff;
+      text-decoration-color: #ffffff;
+    }
+
+    .play-browser-link:active {
+      color: #8db3ff;
+    }
+
+    @media (max-width: 360px) {
+      .play-main {
+        gap: 18px;
+      }
+
+      .play-brand-mark {
+        width: 56px;
+      }
+
+      .play-brand {
+        font-size: 20px;
+      }
+
+      .play-content {
+        padding-bottom: 30px;
+      }
+
+      .play-content h1 {
+        font-size: 2.15rem;
+      }
+
+      .play-store-badge {
+        width: min(195px, 72vw);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .play-store-link:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="play-page">
+  <main class="play-main">
+    <div class="play-brand">
+      <img class="play-brand-mark" src="../assets/setsync-logo.png" width="636" height="331" alt="">
+      <span>SetSync</span>
+    </div>
+
+    <section class="play-content" aria-labelledby="play-title">
+      <h1 id="play-title">Get SetSync</h1>
+      <p class="play-intro">Continue to Google Play to download SetSync for Android.</p>
+      <div class="play-actions">
+        <a class="play-store-link" href="intent://details?id=com.stefancloud.setsync#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.stefancloud.setsync;end" aria-label="Open SetSync in Google Play">
+          <img class="play-store-badge" src="../assets/google-play-badge.png" width="646" height="250" alt="Get SetSync on Google Play">
+        </a>
+        <a class="play-browser-link" href="https://play.google.com/store/apps/details?id=com.stefancloud.setsync">Open in browser instead</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
