@@ -30,12 +30,19 @@
         <a href="privacy.html">Privacy</a>
         <a href="delete-account.html">Delete account</a>
       </nav>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Mobile navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="delete-account.html">Delete account</a>
+        </nav>
+      </details>
     </div>
   </header>
 
   <main id="main-content">
     <section class="home-hero" aria-labelledby="home-title">
-      <img class="hero-art" src="assets/setsync-logo.png" alt="" aria-hidden="true">
       <div class="shell home-hero-inner">
         <p class="eyebrow">Train. Track. Progress.</p>
         <h1 id="home-title">SetSync</h1>
@@ -45,56 +52,51 @@
             <img class="google-play-badge" src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play">
           </a>
         </div>
-        <div class="hero-actions">
-          <a class="button-link primary-link hero-feature-link" href="#features">Explore features</a>
-          <a class="hero-privacy-link" href="privacy.html">Read the Privacy Policy</a>
-        </div>
         <p class="availability-note">Free to use, with no subscriptions or in-app purchases.</p>
+        <a class="hero-feature-link" href="#features">Explore features <span aria-hidden="true">&#8595;</span></a>
       </div>
     </section>
 
     <section id="features" class="page-band feature-section" aria-labelledby="features-title">
       <div class="shell">
         <div class="section-heading">
-          <p class="eyebrow">Built for focused training</p>
-          <h2 id="features-title">Your training, clearly organised</h2>
-          <p>SetSync keeps detailed workout data and progress tools together in a focused training view.</p>
+          <p class="eyebrow">Inside SetSync :</p>
+          <h2 id="features-title">What you can keep track of</h2>
         </div>
 
-        <div class="feature-grid">
-          <article class="feature-item">
-            <h3>Detailed workout tracking</h3>
-            <p>Record exercises, sets, repetitions, weight or plate counts, drop sets, supersets, notes, duration, and completed workout history.</p>
+        <div class="feature-list">
+          <article class="feature-row">
+            <div class="feature-title">
+              <span class="feature-number">Track</span>
+              <h3>Every set, in context.</h3>
+            </div>
+            <p>Record exercises, sets, repetitions, weight or plate counts, drop sets, supersets, notes, and duration. Review the details in completed workout history.</p>
           </article>
-          <article class="feature-item">
-            <h3>Workout templates</h3>
-            <p>Build reusable workout structures, reuse set and drop-set values, and edit or update templates as your training changes.</p>
+          <article class="feature-row">
+            <div class="feature-title">
+              <span class="feature-number">Progress</span>
+              <h3>See what has changed.</h3>
+            </div>
+            <p>Check weight, repetition, plate, set-position, and drop-position PRs in completed-workout summaries. Follow body-weight goals, measurements, changes, trends, and progress graphs.</p>
           </article>
-          <article class="feature-item">
-            <h3>Exact personal records</h3>
-            <p>See weight, repetition, plate, set-position, and drop-position PRs in clear completed-workout summaries.</p>
-          </article>
-          <article class="feature-item">
-            <h3>Weight and measurement progress</h3>
-            <p>Follow body-weight history and goals, body measurements, change summaries, trends, and progress graphs.</p>
-          </article>
-          <article class="feature-item">
-            <h3>Calendar and history</h3>
-            <p>Review workout dates, measurement activity, weekly summaries, and past completed workouts.</p>
-          </article>
-          <article class="feature-item">
-            <h3>Personalisation</h3>
-            <p>Use SetSync in English or Romanian, choose kilograms or pounds, start weeks on Monday or Sunday, and select system, light, or dark appearance.</p>
-            <p>Optional sounds and haptics can provide personal-record feedback.</p>
+          <article class="feature-row">
+            <div class="feature-title">
+              <span class="feature-number">Plan</span>
+              <h3>Keep training organised.</h3>
+            </div>
+            <div class="feature-copy">
+              <p>Build and update workout templates, reuse set and drop-set values, and review workouts, measurements, and weekly summaries in the calendar and history.</p>
+              <p>Choose English or Romanian, kilograms or pounds, Monday or Sunday week starts, and system, light, or dark appearance. Optional sounds and haptics can provide personal-record feedback.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <section class="page-band privacy-summary" aria-labelledby="privacy-summary-title">
-      <div class="shell split-section">
+      <div class="shell privacy-layout">
         <div class="section-heading">
-          <p class="eyebrow">Straightforward by design</p>
+          <p class="eyebrow">Your data</p>
           <h2 id="privacy-summary-title">Privacy and control</h2>
           <p>Your account data is used to provide SetSync features and keep your information connected to your authenticated account.</p>
         </div>
@@ -104,35 +106,6 @@
           <li>No camera, contacts, or location access</li>
           <li>Account and data deletion controls</li>
         </ul>
-      </div>
-    </section>
-
-    <section class="page-band account-section" aria-labelledby="account-title">
-      <div class="shell split-section">
-        <div class="section-heading">
-          <p class="eyebrow">Information and account controls</p>
-          <h2 id="account-title">Understand and manage your data</h2>
-          <p>Read how SetSync handles app data, or follow the instructions to permanently delete your account and associated SetSync data.</p>
-        </div>
-        <div class="action-group" role="group" aria-label="Privacy and account actions">
-          <a class="button-link primary-link" href="privacy.html">Privacy Policy</a>
-          <a class="button-link secondary-link" href="delete-account.html">Delete Account</a>
-          <a class="text-link" href="mailto:setsyncworkout@gmail.com">Email SetSync support</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-band support-section" aria-labelledby="support-title">
-      <div class="shell split-section">
-        <div class="section-heading">
-          <p class="eyebrow">Optional support</p>
-          <h2 id="support-title">Support SetSync</h2>
-          <p>SetSync is free to use. Optional tips help support ongoing development, maintenance, testing and future improvements.</p>
-          <p class="small-note">Ko-fi is an external website. Support does not unlock features and is not a subscription or in-app purchase.</p>
-        </div>
-        <div class="action-group support-action">
-          <a class="button-link secondary-link" href="https://ko-fi.com/setsync" target="_blank" rel="noopener noreferrer" aria-label="Support SetSync on Ko-fi (opens in a new tab)">Support SetSync</a>
-        </div>
       </div>
     </section>
   </main>

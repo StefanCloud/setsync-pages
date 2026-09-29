@@ -30,6 +30,14 @@
         <a href="privacy.html">Privacy</a>
         <a class="active" href="delete-account.html" aria-current="page">Delete account</a>
       </nav>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Mobile navigation">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="delete-account.html" aria-current="page">Delete account</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -39,18 +47,11 @@
       <h1>Delete your SetSync account</h1>
       <p class="lead">Delete your account directly in SetSync, or email support if you cannot access the app. You do not need to reinstall SetSync to submit a request.</p>
       <div class="hero-actions">
-        <a class="button-link primary-link" href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">Request deletion by email</a>
-        <a class="button-link secondary-link" href="#in-app-deletion">View in-app steps</a>
+        <a class="button-link primary-link" href="#in-app-deletion">View in-app steps</a>
       </div>
     </header>
 
-    <nav class="section-nav" aria-label="Account deletion sections">
-      <a href="#email-request">Email request</a>
-      <a href="#data-affected">Data affected</a>
-      <a href="#temporary-retention">Retention</a>
-    </nav>
-
-    <article class="legal-document">
+    <div class="legal-document">
       <section id="before-deleting" class="warning-section">
         <h2>Before deleting</h2>
         <ul>
@@ -78,7 +79,6 @@
         <h2>2. Request deletion by email</h2>
         <p>If you cannot access the app, email <a href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">setsyncworkout@gmail.com</a>. Send the request from, or include, the email address connected to your SetSync account.</p>
         <p>Do not send your password. To protect the account, the developer may reply and request additional non-password information to verify ownership. A verified request will be processed as soon as reasonably practical.</p>
-        <a class="button-link primary-link" href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">Email SetSync support</a>
       </section>
 
       <section id="data-affected">
@@ -115,7 +115,7 @@
         <p>For questions about deletion or the information connected to your account, email <a href="mailto:setsyncworkout@gmail.com">setsyncworkout@gmail.com</a>. Include enough information to identify the account, but never include your password.</p>
         <p><a href="privacy.html">Read the SetSync Privacy Policy</a> for more information about data handling, retention, service providers, and privacy choices.</p>
       </section>
-    </article>
+    </div>
   </main>
 
   <footer class="site-footer">
