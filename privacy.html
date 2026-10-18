@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SetSync Privacy Policy covering account data, workouts, personal records, body weight, measurements, local settings, Firebase, and deletion.">
+  <meta name="description" content="SetSync Privacy Policy covering sign-in, linked accounts, workouts, progress, device storage, Firebase and account deletion.">
   <meta name="theme-color" content="#10213d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SetSync">
@@ -45,7 +45,7 @@
     <header class="legal-hero">
       <h1>Privacy Policy</h1>
       <p class="lead">This policy explains what information SetSync handles, why it is needed, and the controls available to you.</p>
-      <p class="effective-date">Effective date: July 29, 2026</p>
+      <p class="effective-date">Effective date: October 18, 2026</p>
     </header>
 
     <nav class="section-nav" aria-label="Privacy policy highlights">
@@ -67,8 +67,9 @@
         <h2>2. Information you provide</h2>
         <p>The information SetSync handles depends on the features you choose to use.</p>
         <ul class="detail-list">
-          <li><strong>Account information:</strong> your email address and the password you submit to Firebase Authentication for account creation, sign-in, email verification, password reset, and reauthentication. Firebase assigns a user ID and maintains verification, authentication-state, and related security metadata. The developer does not store a separate copy of your password.</li>
-          <li><strong>Workouts and history:</strong> workout names, dates, timestamps, status, start and completion times, duration, notes, exercise names, set order and position, repetitions, weight or plate values, load mode, parent-set and drop-position relationships, supersets, completed-workout summaries, template source, and related workout details.</li>
+          <li><strong>Account information:</strong> your email address, Firebase user ID, linked sign-in provider identifiers, verification status, authentication state, and related security metadata. If you use email and password sign-in, Firebase Authentication handles the password you submit for account creation, sign-in, and reauthentication, as well as email verification and password reset. The developer does not store a separate copy of your password.</li>
+          <li><strong>Google and Apple sign-in:</strong> authentication credentials and account information supplied by the sign-in provider you choose, including provider-specific identifiers and an email address when supplied. On iOS, Apple sign-in requests your email address and full name; a returned name may be saved as your Firebase display name. SetSync does not receive your Google or Apple password.</li>
+          <li><strong>Workouts and history:</strong> workout names, dates, timestamps, status, start and completion times, duration, notes, exercise names, set order and position, exercise and set skip status, repetitions, weight or plate values, load mode, parent-set and drop-position relationships, supersets, completed-workout summaries, template source, saved exercise names, and related workout details.</li>
           <li><strong>Workout templates:</strong> template names and notes, exercises, normal and drop sets, repetitions, weights, plate counts, supersets, reused or suggested values, and template update preferences.</li>
           <li><strong>Body weight:</strong> body-weight entries, dates and timestamps, weight-unit preference, and a target-weight goal.</li>
           <li><strong>Body measurements:</strong> a selected or custom body-area or measurement type, measurement value, measurement date, and creation or update timestamps. Body-weight and body-measurement information may be health or fitness information.</li>
@@ -92,7 +93,7 @@
 
       <section id="local-storage">
         <h2>4. Information stored on your device</h2>
-        <p>SetSync stores limited information locally where needed to operate the app. This can include your language and appearance choices, account-scoped preference caches linked to your Firebase user ID, and Firebase authentication or session information used to keep you signed in. The app may also hold temporary application state while it is running.</p>
+        <p>SetSync stores information locally where needed to operate the app. This can include your language and appearance choices, account-scoped preferences, cached workout templates and recent workout summaries, the current workout reference, and Firebase authentication or session information used to keep you signed in. Account-scoped caches are linked to your Firebase user ID. The app may also hold temporary application state while it is running.</p>
         <p>Local preference and authentication storage is not data sharing. It is protected by the safeguards available on your device, but no local storage method can be guaranteed to be perfectly secure. Clearing app data or uninstalling SetSync may remove local information, but it does not delete your SetSync account or cloud-hosted account data.</p>
       </section>
 
@@ -100,7 +101,7 @@
         <h2>5. How SetSync uses information</h2>
         <p>SetSync uses information only to provide, secure, maintain, and support the service. Uses include:</p>
         <ul>
-          <li>Creating and authenticating accounts, verifying email addresses, resetting passwords, and keeping users signed in.</li>
+          <li>Creating and authenticating accounts, linking available sign-in methods, verifying email addresses, resetting passwords where applicable, and keeping users signed in.</li>
           <li>Saving and retrieving data associated with the authenticated Firebase user ID.</li>
           <li>Recording and displaying workouts, completed history, notes, duration, and workout summaries.</li>
           <li>Creating, reusing, editing, and updating workout templates.</li>
@@ -115,8 +116,10 @@
       </section>
 
       <section id="firebase">
-        <h2>6. Firebase and Google service providers</h2>
-        <p>SetSync uses Firebase Authentication for email and password accounts, verification, password reset, persistent authentication, and reauthentication. It uses Cloud Firestore and Firebase/Google infrastructure to store and synchronize user-scoped app data.</p>
+        <h2>6. Firebase, Google and Apple authentication</h2>
+        <p>SetSync uses Firebase Authentication for email and password accounts, Google Sign-In and, on supported iOS devices, Sign in with Apple. Firebase manages authentication, linked providers, verification, password reset where applicable, persistent sessions, and reauthentication. SetSync uses Cloud Firestore and Firebase/Google infrastructure to store and synchronize user-scoped app data.</p>
+        <p>When you choose Google or Apple sign-in, that provider processes the sign-in request and SetSync passes the resulting authentication credential to Firebase. You can connect an available Google or Apple sign-in method from Account. Linking keeps the existing Firebase user ID and associated SetSync data; it does not merge separate SetSync accounts.</p>
+        <p>For Apple-linked accounts, the in-app deletion flow uses Apple confirmation on a supported iOS device. It sends a fresh Apple authorization code to a Firebase function that requests revocation of SetSync's Apple sign-in authorization before account data is deleted. If confirmation or revocation fails, the app reports that deletion could not be completed.</p>
         <p>Google generally acts as a service provider when processing SetSync data through these Firebase services. Google may process authentication credentials, email addresses, Firebase user IDs, IP addresses, user-agent information, and other technical, security, or service information required to provide, protect, and maintain those services.</p>
         <p>Google's processing is also governed by its own terms, retention requirements, and privacy practices. Learn more from the official <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" aria-label="Firebase privacy and security information (opens in a new tab)">Firebase privacy and security information</a>.</p>
       </section>
@@ -131,7 +134,7 @@
       <section id="sharing">
         <h2>8. Data sharing, sale, advertising and website analytics</h2>
         <p>SetSync does not sell personal data, does not share app data with advertisers, and does not display advertisements.</p>
-        <p>Firebase and Google process information as service providers so authentication, storage, synchronization, security, and related app functions can operate. Information may also be disclosed where reasonably necessary to comply with applicable law, a valid legal process, or to protect the security and rights of users, the service, or others.</p>
+        <p>Firebase and Google process information as service providers so authentication, storage, synchronization, security, and related app functions can operate. If you choose Google or Apple sign-in, the chosen provider also processes the authentication request. Information may also be disclosed where reasonably necessary to comply with applicable law, a valid legal process, or to protect the security and rights of users, the service, or others.</p>
         <p>This static website does not set cookies and does not include analytics scripts, tracking pixels, advertising scripts, or third-party fonts. If you choose an external link, such as Ko-fi or Firebase information, the destination website processes the resulting visit under its own practices.</p>
       </section>
 
@@ -156,17 +159,17 @@
 
       <section id="account-deletion">
         <h2>12. Account and data deletion</h2>
-        <p>In the app, open <strong>Account</strong>, select <strong>Delete account</strong>, confirm the warning, enter your current password when reauthentication is required, and complete deletion.</p>
+        <p>In the app, open <strong>Account</strong>, select <strong>Delete account</strong>, confirm the warning, and complete the account confirmation shown: enter your SetSync password, or confirm through Google or Apple. Apple-linked accounts require Apple confirmation on a supported iOS device. If the required sign-in method is unavailable, use the email request option below.</p>
         <p>If you cannot access the app, email <a href="mailto:setsyncworkout@gmail.com?subject=SetSync%20account%20deletion%20request">setsyncworkout@gmail.com</a> from, or identify, the email address connected to the account. Do not send your password. The developer may request additional non-password information to verify ownership and will process a verified request as soon as reasonably practical.</p>
         <p>Deletion covers the user-scoped SetSync information connected to the Firebase user ID, including where applicable:</p>
         <ul>
           <li>The Firebase Authentication account and user profile or settings documents.</li>
-          <li>Preferences, workout sessions and history, and workout templates.</li>
+          <li>Preferences, workout sessions and history, workout templates, and saved exercise names.</li>
           <li>Body-weight entries, the target-weight goal, and body measurements.</li>
           <li>Calendar or activity markers and derived personal-record metadata.</li>
           <li>Other user-scoped SetSync data stored for the account.</li>
         </ul>
-        <p>Uninstalling SetSync does not delete the account or cloud data. Deleting a SetSync account also does not delete a Google account, Ko-fi account, Stripe or PayPal record, email-provider record, or any other separate third-party account. See the complete <a href="delete-account.html">SetSync account-deletion instructions</a>.</p>
+        <p>Uninstalling SetSync does not delete the account or cloud data. Deleting a SetSync account also does not delete a Google or Apple account, Ko-fi account, Stripe or PayPal record, email-provider record, or any other separate third-party account. See the complete <a href="delete-account.html">SetSync account-deletion instructions</a>.</p>
       </section>
 
       <section id="choices">
