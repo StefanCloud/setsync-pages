@@ -220,45 +220,44 @@ p {
 }
 
 .download-action {
+  --badge-height: 54px;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px 18px;
+  gap: 8px 10px;
   margin-top: 30px;
 }
 
-.platform-note {
-  margin: 0;
-  color: #b8c7dc;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.google-play-link {
+.store-link {
   display: inline-flex;
   border-radius: 10px;
   line-height: 0;
   transition: transform 160ms ease, opacity 160ms ease;
 }
 
-.google-play-link:hover {
+.store-link:hover {
   transform: translateY(-2px);
 }
 
-.google-play-link:focus-visible {
+.store-link:focus-visible {
   outline: 3px solid rgba(121, 166, 255, 0.75);
   outline-offset: 4px;
   border-radius: 10px;
 }
 
-.google-play-link:active {
+.store-link:active {
   opacity: 0.88;
   transform: translateY(0);
 }
 
-.google-play-badge {
-  width: min(210px, 72vw);
-  height: auto;
+.store-link img {
+  width: auto;
+  height: var(--badge-height);
+}
+
+.store-link .google-play-badge {
+  /* The visible badge occupies 168 of the PNG's 250 pixels in height. */
+  height: calc(var(--badge-height) * 250 / 168);
 }
 
 .availability-note {
@@ -727,13 +726,10 @@ p {
   }
 
   .download-action {
+    --badge-height: 52px;
     justify-content: center;
     flex-direction: column;
     margin-top: 26px;
-  }
-
-  .google-play-badge {
-    width: min(200px, 72vw);
   }
 
   .availability-note {
@@ -860,7 +856,7 @@ p {
     transition-duration: 0.01ms !important;
   }
 
-  .google-play-link:hover,
+  .store-link:hover,
   .primary-link:hover {
     transform: none;
   }
